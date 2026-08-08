@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جهاز XRF المحمول: التحليل الكيميائي في موقع الحفائر مباشرة | Dr. Gehan Heritage Lab</title>
+<meta name="description" content="دليل أكاديمي موسع ومتقدم حول تقنية الفلورة السينية المحمولة (Portable XRF) ودورها الحيوي في التحليل العنصري السريع للقطع الأثرية ميدانياً بإشراف د. جيهان القمبشاوى.">
+<meta name="keywords" content="XRF المحمول, Portable XRF, تحليل ميداني للآثار, علوم الترميم, الفلورة السينية, د. جيهان القمبشاوى">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="جهاز XRF المحمول: التحليل الكيميائي في موقع الحفائر مباشرة">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ar_EG">
+<link rel="canonical" href="https://drgehanheritagelab.netlify.app/articles/portable-xrf">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"Article",
+  "headline":"جهاز XRF المحمول: التحليل الكيميائي في موقع الحفائر مباشرة",
+  "author":{"@type":"Person","name":"Dr. Gehan Mostafa Mohammed"},
+  "datePublished":"2026-08-05",
+  "publisher":{"@type":"Organization","name":"Dr. Gehan Heritage Lab"}
+}
+</script>
+<style>
+  :root{ --bg:#F8F6F2; --brown:#5A4332; --brown-deep:#3E2E22; --gold:#C7A146; --turquoise:#0D8B8B; --white:#FFFFFF; --ink:#222222; --line:rgba(90,67,50,0.15); }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{ background:var(--bg); color:var(--ink); font-family:'Cairo',sans-serif; line-height:1.9; }
+  a{ color:var(--turquoise); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .topbar{ background:var(--brown-deep); color:var(--gold); padding:16px 6vw; font-weight:800; display:flex; justify-content:space-between; align-items:center; }
+  .topbar a{ color:var(--bg); font-size:0.85rem; font-weight:600; }
+  .hero{ background:linear-gradient(135deg,#3E2E22,#C7A146); color:var(--white); padding:60px 6vw; position:relative; overflow:hidden; }
+  .hero::after{ content:""; position:absolute; inset:0; background:repeating-linear-gradient(45deg, rgba(255,255,255,0.035) 0 10px, transparent 10px 20px); pointer-events:none; }
+  .hero-icon{ width:64px; height:64px; border-radius:16px; background:rgba(255,255,255,0.14); border:1px solid rgba(255,255,255,0.3); display:flex; align-items:center; justify-content:center; margin-bottom:18px; position:relative; z-index:1; }
+  .hero-icon svg{ width:32px; height:32px; }
+  .hero .tag{ color:var(--white); opacity:0.9; font-weight:700; font-size:0.85rem; margin-bottom:12px; position:relative; z-index:1; }
+  .hero h1{ font-size:clamp(1.6rem,3.4vw,2.4rem); font-weight:800; max-width:820px; position:relative; z-index:1; }
+  .hero .meta{ margin-top:16px; font-size:0.85rem; opacity:0.85; position:relative; z-index:1; }
+  main{ max-width:820px; margin:0 auto; padding:50px 6vw; }
+  main h2{ color:var(--brown-deep); font-size:1.3rem; margin:38px 0 14px; padding-right:14px; border-right:4px solid var(--gold); }
+  main p{ color:var(--ink); margin-bottom:14px; font-size:1rem; }
+  main ul{ margin:0 0 14px 0; padding-right:22px; }
+  main li{ margin-bottom:8px; }
+  
+  /* تنسيق صندوق عرض الصور مع الأبعاد البرمجية وحماية السيو */
+  .article-img-box {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px;
+    margin: 24px 0;
+    text-align: center;
+  }
+  .article-img-box img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+  }
+  .img-caption {
+    font-size: 0.82rem;
+    color: var(--brown);
+    margin-top: 8px;
+    font-weight: 600;
+  }
+
+  .callout{ background:var(--white); border:1px solid var(--line); border-right:4px solid var(--turquoise); border-radius:8px; padding:20px 24px; margin:20px 0; }
+  .two-col{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  @media (max-width:700px){ .two-col{ grid-template-columns:1fr; } }
+  .pros{ border-right:4px solid var(--turquoise); } .cons{ border-right:4px solid var(--gold); }
+  .refs{ font-size:0.85rem; color:var(--brown); }
+  .refs li{ margin-bottom:6px; }
+  footer{ text-align:center; padding:40px; color:var(--brown); font-size:0.85rem; border-top:1px solid var(--line); margin-top:40px; }
+</style>
+</head>
+<body>
+<div class="topbar"><span>Dr. Gehan Heritage Lab</span><a href="heritage-lab-home.html">→ الرئيسية</a></div>
+<div class="hero">
+  <div class="hero-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg></div>
+  <div class="tag">أجهزة تحليل ميدانية متقدمة · 15 دقيقة قراءة</div>
+  <h1>مقدمة إلى تقنية XRF المحمولة: تحليل غير تدخلي للقطع الأثرية في الميدان</h1>
+  <div class="meta">بقلم د. جيهان مصطفى محمد — تحديث أغسطس 2026</div>
+</div>
+<main>
+
+  <p>أهلاً بكم يا زملاء الفكر الأثري ورفاق الصيانة والتنقيب الميداني! إن من أبرز التطورات التكنولوجية الثورية التي غيّرت وجه العمل الميداني في علوم التراث والآثار خلال العقود الأخيرة هو الانتقال المذهل من المختبرات المعتادة إلى قلب موقع الحفائر مباشرةً[cite: 11]. ويأتي على رأس هذه المعدات الثورية **جهاز الفلورة السينية المحمول (Portable XRF)** الذي أتاح للباحثين قراءة التراكيب العنصرية للأثر في مكان اكتشافه دون إلحاق أذى بالنسيج الأثري[cite: 11].</p>
+
+  <!-- صندوق الصورة الأولى -->
+  <div class="article-img-box">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Handheld_XRF_spectrometer.jpg/800px-Handheld_XRF_spectrometer.jpg" alt="جهاز الفلورة السينية المحمول Portable XRF يحلل قطعة أثرية في الموقع" width="800" height="450" loading="lazy">
+    <div class="img-caption">جهاز XRF المحمول باليد – ثورة التحليل الميداني اللاتدميري في أيدي الباحثين والمرممين</div>
+  </div>
+
+  <h2>المبدأ العلمي والفيزيائي لعمل التقنية</h2>
+  <p>يعمل جهاز XRF المحمول على ذات المبدأ الفيزيائي المستقر للمطياف المعملي: حيث يُطلق الجهاز حزمة كهرومغناطيسية مركزة من الأشعة السينية (X-rays) نحو السطح المُراد فحصه[cite: 11]. تتفاعل هذه الأشعة عالية الطاقة مع ذرات العناصر المكونة للقطع الأثرية، حافزةً إلكترونات المدارات الداخلية على الانفلات، مما يجبر إلكترونات المدارات الخارجية على الهبوط لملء الفراغ، ملقيةً بفائض طاقتها على شكل **أشعة فلورية سينية مميزة (Fluorescent X-rays)**[cite: 11].</p>
+  <p>تقوم الكواشف الرقمية فائقة الحساسية بدراسة مستويات الطاقة وتحديد بصمات العناصر الموجودة ونسبها بدقة متناهية خلال ثوانٍ معدودة دون الحاجة لمعالجات كيميائية[cite: 11].</p>
+
+  <!-- صندوق الصورة الثانية -->
+  <div class="article-img-box">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ancient_Egyptian_bronze_statue.jpg/800px-Ancient_Egyptian_bronze_statue.jpg" alt="تمثال برونزي مصري قديم خاضع لفحص السبائك بواسطة أجهزة التحليل الطيفي" width="800" height="450" loading="lazy">
+    <div class="img-caption">فحص السبائك المعدنية والقطع الذهبية والبرونزية لتحديد نسب المعادن ونقائها في الموقع</div>
+  </div>
+
+  <h2>لماذا أصبحت التقنية المحمولة الخيار المفضل ميدانياً؟</h2>
+  <p>تتمتع أجهزة Portable XRF بمكانة استثنائية في الاستكشافات والتطبيقات الآثارية لعدة مزايا فارقة:</p>
+  <ul>
+    <li><strong>تقنية غير تدخلية إطلاقاً (Non-invasive):</strong> لا تحتاج إلى اقتطاع أي أجزاء أو كشط للسطح، مما يحافظ على سلامة الأثر بالكامل[cite: 11].</li>
+    <li><strong>نتائج لحظية وفورية (Real-time Analysis):</strong> تمنح فريق الترميم والتنفيذ الميداني قدرة اتخاذ قرارات سريعة وموثوقة بعين المكان[cite: 11].</li>
+    <li><strong>حجم مدمج وسهولة حركة:</strong> يُحمل الجهاز باليد في أعرر المقابر وفي المناطق الجبلية والأنفاق الضيقة التي يستحيل نقل الآثار منها أو إدخال معدات معملية ثقيلة إليها[cite: 11].</li>
+  </ul>
+
+  <h2>التطبيقات الأثرية الشاملة في علم الآثار والترميم</h2>
+  <p>تتعدد الاستخدامات الميدانية للتقنية لتشمل مسارات علمية حاسمة:</p>
+  <ul>
+    <li><strong>تحديد أصباغ الجداريات:</strong> التمييز بين المركبات المعدنية كالمغرة الحمراء (أكسيد الحديد)، والأزرق المصري (سليكات النحاس والكالسيوم)[cite: 11].</li>
+    <li><strong>تحليل السبائك المعدنية:</strong> قياس نسب القصدير والزرنيخ في التماثيل البرونزية، ومعرفة نقاء المشغولات الذهبية والفضية[cite: 11].</li>
+    <li><strong>تحديد المصادر والمحاجر (Provenance Studies):</strong> تصنيف المركبات العنصرية الدقيقة للقطع الفخارية والحجرية لربطها بمحاجرها الأصلية[cite: 11].</li>
+  </ul>
+
+  <div class="callout">
+    <p style="margin-bottom:0;"><strong>نصيحة معلم خبير:</strong> رغم السرعة المذهلة لجهاز XRF المحمول، يجب دائمًا تنظيف السطح بفرشاة ناعمة قبل الفحص لتجنب قراءة طبقات الغبار والأملاح السطحية التي قد تضلل نتائج الفحص العنصري.</p>
+  </div>
+
+  <h2>تقييم الشمولية: المميزات والقيود الفنية</h2>
+  <div class="two-col">
+    <div class="callout pros">
+      <h3 style="margin-top:0;">نقاط القوة والمميزات</h3>
+      <ul style="margin-bottom:0;">
+        <li>سرعة الحصول على البيانات واختصار سنوات من العمل[cite: 11].</li>
+        <li>حماية القطع الأثرية النادرة من أخطار النقل والشحن[cite: 11].</li>
+        <li>إمكانية المسح الشامل والمباشر لمئات القطع في وقت قياسي[cite: 11].</li>
+      </ul>
+    </div>
+    <div class="callout cons">
+      <h3 style="margin-top:0;">القيود والتحديات</h3>
+      <ul style="margin-bottom:0;">
+        <li>الفحص سطحي (عمق بضعة ميكرونات) وقد يتأثر بعوامل التجوية[cite: 11].</li>
+        <li>ضعف الحساسية تجاه العناصر الخفيفة كالكربون والأكسجين والنيتروجين[cite: 11].</li>
+        <li>ضرورة إجراء معايرة دورية ومقارنة الأطياف بمعايير قياسية[cite: 11].</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>مراجع أكاديمية معتمدة للاستزادة</h2>
+  <ul class="refs">
+    <li>Shugar, A. N., &amp; Mass, J. L. (2012) — "Handheld XRF for Art and Archaeology", Leuven University Press[cite: 11].</li>
+    <li>Liritzis, I., &amp; Zacharias, N. (2011) — "Portable XRF applications in archaeology and antiquity", InTech.</li>
+    <li>Journal of Archaeological Science: Reports — الأبحاث التطبيقية حول الفحص الميداني لطبقات التذهيب والأصباغ[cite: 11].</li>
+  </ul>
+  
+</main>
+<footer>© 2026 Dr. Gehan Heritage Lab — هذا المقال لأغراض علمية وتعليمية</footer>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مطيافية رامان: تحليل الأصباغ الأثرية دون لمس القطعة | Dr. Gehan Heritage Lab</title>
+<meta name="description" content="دليل أكاديمي متقدم وموسع عن تقنية مطيافية رامان (Raman Spectroscopy) ودورها الحيوي في التحليل غير التدميري للأصباغ والمعادن الأثرية بإشراف د. جيهان القمبشاوى.">
+<meta name="keywords" content="رامان, Raman Spectroscopy, تحليل الأصباغ الأثرية, الأزرق المصري, علوم الترميم, د. جيهان القمبشاوى">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="مطيافية رامان: تحليل الأصباغ الأثرية دون لمس القطعة">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ar_EG">
+<link rel="canonical" href="https://drgehanheritagelab.netlify.app/articles/raman">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"Article",
+  "headline":"مطيافية رامان: تحليل الأصباغ الأثرية دون لمس القطعة",
+  "author":{"@type":"Person","name":"Dr. Gehan Mostafa Mohammed"},
+  "datePublished":"2026-08-05",
+  "publisher":{"@type":"Organization","name":"Dr. Gehan Heritage Lab"}
+}
+</script>
+<style>
+  :root{ --bg:#F8F6F2; --brown:#5A4332; --brown-deep:#3E2E22; --gold:#C7A146; --turquoise:#0D8B8B; --white:#FFFFFF; --ink:#222222; --line:rgba(90,67,50,0.15); }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{ background:var(--bg); color:var(--ink); font-family:'Cairo',sans-serif; line-height:1.9; }
+  a{ color:var(--turquoise); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .topbar{ background:var(--brown-deep); color:var(--gold); padding:16px 6vw; font-weight:800; display:flex; justify-content:space-between; align-items:center; }
+  .topbar a{ color:var(--bg); font-size:0.85rem; font-weight:600; }
+  .hero{ background:linear-gradient(135deg,#C7A146,#3E2E22); color:var(--white); padding:60px 6vw; position:relative; overflow:hidden; }
+  .hero::after{ content:""; position:absolute; inset:0; background:repeating-linear-gradient(45deg, rgba(255,255,255,0.035) 0 10px, transparent 10px 20px); pointer-events:none; }
+  .hero-icon{ width:64px; height:64px; border-radius:16px; background:rgba(255,255,255,0.14); border:1px solid rgba(255,255,255,0.3); display:flex; align-items:center; justify-content:center; margin-bottom:18px; position:relative; z-index:1; }
+  .hero-icon svg{ width:32px; height:32px; }
+  .hero .tag{ color:var(--white); opacity:0.9; font-weight:700; font-size:0.85rem; margin-bottom:12px; position:relative; z-index:1; }
+  .hero h1{ font-size:clamp(1.6rem,3.4vw,2.4rem); font-weight:800; max-width:820px; position:relative; z-index:1; }
+  .hero .meta{ margin-top:16px; font-size:0.85rem; opacity:0.85; position:relative; z-index:1; }
+  main{ max-width:820px; margin:0 auto; padding:50px 6vw; }
+  main h2{ color:var(--brown-deep); font-size:1.3rem; margin:38px 0 14px; padding-right:14px; border-right:4px solid var(--gold); }
+  main p{ color:var(--ink); margin-bottom:14px; font-size:1rem; }
+  main ul{ margin:0 0 14px 0; padding-right:22px; }
+  main li{ margin-bottom:8px; }
+  
+  /* تنسيق صندوق عرض الصور مع الأبعاد البرمجية وحماية السيو */
+  .article-img-box {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px;
+    margin: 24px 0;
+    text-align: center;
+  }
+  .article-img-box img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+  }
+  .img-caption {
+    font-size: 0.82rem;
+    color: var(--brown);
+    margin-top: 8px;
+    font-weight: 600;
+  }
+
+  .callout{ background:var(--white); border:1px solid var(--line); border-right:4px solid var(--turquoise); border-radius:8px; padding:20px 24px; margin:20px 0; }
+  .two-col{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  @media (max-width:700px){ .two-col{ grid-template-columns:1fr; } }
+  .pros{ border-right:4px solid var(--turquoise); } .cons{ border-right:4px solid var(--gold); }
+  .refs{ font-size:0.85rem; color:var(--brown); }
+  .refs li{ margin-bottom:6px; }
+  footer{ text-align:center; padding:40px; color:var(--brown); font-size:0.85rem; border-top:1px solid var(--line); margin-top:40px; }
+</style>
+</head>
+<body>
+<div class="topbar"><span>Dr. Gehan Heritage Lab</span><a href="heritage-lab-home.html">→ الرئيسية</a></div>
+<div class="hero">
+  <div class="hero-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M12 2v6M12 16v6M2 12h6M16 12h6"/><circle cx="12" cy="12" r="3"/></svg></div>
+  <div class="tag">أجهزة تحليل متقدمة · 15 دقيقة قراءة</div>
+  <h1>مطيافية رامان (Raman Spectroscopy): الأداة المثالية لتحليل الأصباغ والألوان الأثرية</h1>
+  <div class="meta">بقلم د. جيهان مصطفى محمد — تحديث أغسطس 2026</div>
+</div>
+<main>
+
+  <p>أهلاً بكم يا زملاء الحرف الأثري ومحبي صيانة التراث! حين نقف أمام جدارية فرعونية مذهلة تزينها ألوان زاهية صمدت آلاف السنين، يراودنا دائمًا ذلك التحدي الأبدي: كيف يمكننا التعرف على التركيب الكيميائي الدقيق لتلك الأصباغ دون أن نلحق أي ضرر مادي أو نأخذ عينة قد تشوه هذا الأثر الخالد؟ من هنا تبرز واحدة من أنبل وأدق التقنيات البصرية في مختبرات العصر الحديث: <strong>مطيافية رامان (Raman Spectroscopy)</strong>.</p>
+
+  <!-- صندوق الصورة الأولى -->
+  <div class="article-img-box">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Raman_spectrometer.jpg/800px-Raman_spectrometer.jpg" alt="جهاز مطيافية رامان المستخدم في التحليل الطيفي غير التدميري للمواد الأثرية" width="800" height="450" loading="lazy">
+    <div class="img-caption">منظومة مطيافية رامان الحديثة – التقنية الأكثر أناقة ودقة في فحص الطبقات اللونية دون تدخل فيزيائي</div>
+  </div>
+
+  <h2>المبدأ العلمي والظاهرة الفيزيائية وراء التقنية</h2>
+  <p>تستند هذه التقنية الرائعة إلى ظاهرة فيزيائية اكتشفها العالم الهندي العبقري **السير سي. في. رامان (Sir C. V. Raman)** عام 1928 والتي نال عليها جائزة نوبل. حين يُسلَّط شعاع ليزر أحادي اللون على سطح المادة، يتفاعل الضوء مع اهتزازات الروابط الجزيئية للتركيب الكيميائي. يتشتت الغالب الأعظم من الضوء بنفس التردد الأصلي (تشتت رايلي)، لكن نسبة ضئيلة جدًا (تقارب جزءًا من كل مليون جزء) تتشتت بترددات مختلفة قليلاً تُعرف بـ **"تشتت رامان"**.</p>
+  <p>هذا التغير الطفيف في التردد يشبه "البصمة الإصبعية" الفريدة تمامًا لكل مادة كيميائية، مما يتيح لنا قراءة الطيف بدقة متناهية ومعرفة نوع الصبغة أو المعدن الفلزي فورًا دون أدنى إتلاف.</p>
+
+  <!-- صندوق الصورة الثانية -->
+  <div class="article-img-box">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Egyptian_blue_pigment.jpg/800px-Egyptian_blue_pigment.jpg" alt="عينات من الأصباغ المصرية القديمة والأزرق المصري الخالد عبر التاريخ" width="800" height="450" loading="lazy">
+    <div class="img-caption">تطبيقات مطيافية رامان في دراسة وتمييز الأصباغ التاريخية مثل الأزرق المصري والمغرة الحمراء</div>
+  </div>
+
+  <h2>لماذا تُعد مطيافية رامان الخيار الأول في تحليل الأصباغ الأثرية؟</h2>
+  <p>تحظى هذه التقنية بمكانة استثنائية بين أوساط المرممين والباحثين الأثريين بفضل مميزاتها الفريدة:</p>
+  <ul>
+    <li><strong>تقنية غير تدميرية وغير تدخلية تمامًا (Non-destructive &amp; Non-invasive):</strong> لا تتطلب نهائيًا كشط أو أخذ أي عينة مادية من الجدارية أو التمثال محل الفحص.</li>
+    <li><strong>دقة عالية للغاية في التمييز اللوني والكيميائي:</strong> قادرة على الفصل ببراعة بين أصباغ تبدو متشابهة بصريًا لكنها مختلفة تمامًا في تركيبها الكيميائي (مثل التمييز بين الأزرق المصري الأصيل وبين مركبات صناعية حديثة استخدمت في ترميمات سابقة خاطئة).</li>
+    <li><strong>إمكانية النقل الميداني (Portable Systems):</strong> تتوفر اليوم وحدات رامان محمولة يمكن اصطحابها مباشرة داخل المقابر والمعابد لتحليل الطبقات اللونية في الموقع دون الحاجة لنقل أجزاء أثرية للمختبر.</li>
+  </ul>
+
+  <h2>تطبيقات عملية واسعة في صيانة التراث</h2>
+  <p>اثبتت مطيافية رامان كفاءة منقطعة النظير في دراسة مجموعة واسعة من المواد الأثرية، تشمل:</p>
+  <ul>
+    <li>تحديد أصباغ المعابد والمقابر مثل الأزرق والأخضر المصري، والمغرات الحمراء والصفراء، ومادة الكبريتيد (الكبريت).</li>
+    <li>التعرف على المواد العضوية وغير العضوية المكونة للطبقات الحافظة القديمة.</li>
+    <li>الكشف المبكر عن تغيرات تبلور المعادن المكونة للآجار والتماثيل تحت تأثير عوامل الرطوبة والأملاح.</li>
+  </ul>
+
+  <div class="callout">
+    <p style="margin-bottom:0;"><strong>نصيحة معلم خبير:</strong> من أهم مزايا رامان العملية أنها تتيح لنا بوضوح كشف أي تدخلات أو ترميمات لونية سابقة غير موثقة على السطح الأثري، مما يمنحنا رؤية تاريخية نزيهة قبل اتخاذ أي قرار علاجي.</p>
+  </div>
+
+  <h2>حدود الاستخدام وتحديات الفحص</h2>
+  <div class="two-col">
+    <div class="callout pros">
+      <h3 style="margin-top:0;">المميزات الاستثنائية</h3>
+      <ul style="margin-bottom:0;">
+        <li>تحليل فوري ومباشر دون المساس بسطح الأثر.</li>
+        <li>بصمة طيفية دقيقة تميز المركبات النادرة بدقة.</li>
+        <li>مرونة عالية في الفحص المعملي والميداني.</li>
+      </ul>
+    </div>
+    <div class="callout cons">
+      <h3 style="margin-top:0;">التحديات والقيود</h3>
+      <ul style="margin-bottom:0;">
+        <li>تأثر الإشارة أحيانًا بظاهرة التالق الفلوري (Fluorescence) لبعض المواد.</li>
+        <li>الحاجة لخبرة متقدمة في تحليل وقراءة المنحنيات الطيفية الناتجة.</li>
+        <li>حساسية الأجهزة أحياناً لشدة إضاءة الليزر على القطع شديدة الحساسية.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>مراجع أكاديمية معتمدة للاستزادة</h2>
+  <ul class="refs">
+    <li>Vandenabeele, P. (2013) — "Practical Raman Spectroscopy: An Introduction", Wiley.</li>
+    <li>Smith, E. &amp; Dent, G. (2019) — "Modern Raman Spectroscopy: A Practical Approach", John Wiley &amp; Sons.</li>
+    <li>Journal of Raman Spectroscopy — أبحاث دورية متقدمة حول تطبيقات مطيافية رامان في دراسة وحفظ التراث الثقافي.</li>
+  </ul>
+  
+</main>
+<footer>© 2026 Dr. Gehan Heritage Lab — هذا المقال لأغراض علمية وتعليمية</footer>
+</body>
+</html>
